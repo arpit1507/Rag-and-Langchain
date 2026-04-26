@@ -1,0 +1,49 @@
+Arpit Agrawal
+M.Sc. Data Science — Data Scientist
++49-15510836138 arpit.agarawal@tu-dortmund.de linkedin.com/in/agrawalarpitanil
+Summary
+M.Sc. Data Science student at TU Dortmund with industry experience at KPMG in analytics and automation.
+Skilled in statistical modeling, Bayesian inference, and deep learning with hands-on experience building large-scale
+ML models.
+Skills
+Programming: Python (Pandas, NumPy, scikit-learn), SQL, R
+Data & Tools: Excel (advanced formulas, data cleaning), Tableau, Power BI
+Systems & Software: MS Office (Excel, Outlook), Windows OS
+Digital Platforms: Basic familiarity with Moodle and TYPO3
+Other: Data Cleaning, Data Validation, Reporting, Git, Selenium
+Experience
+Data Analyst (Internship + Full-time) Jan 2023 – Nov 2023
+KPMG India – Government and Public Sector (HHSS), Delhi, India Tools: Python, SQL, Tableau, Excel, Selenium
+– Integrated 3+ government applications with centralized SQL databases, handling datasets exceeding 100K+ records to
+ensure structured and reliable data flow.
+– Cleaned, structured, and validated large datasets in Excel using advanced functions, data validation, and structured
+tables to improve data consistency and usability.
+– Developed 5+ interactive dashboards in Tableau and Quantela used by 20+ stakeholders to track operational KPIs and
+public health metrics.
+– Automated daily reporting workflows using Selenium-based scripts, reducing manual reporting effort by approximately
+40% and improving reporting consistency.
+– Performed large-scale data cleaning and transformation across Excel, Python, and SQL pipelines to improve reporting
+accuracy and reduce data discrepancies across systems.
+Projects
+Financial Data Analyser | Python, Streamlit, Time Series, Git
+– Developed a modular financial analytics application with a structured Python codebase, including data processing,
+modeling, and visualization components.
+– Built automated data preprocessing pipelines for cleaning, validating, and aggregating transaction data from Excel
+sources.
+– Designed an interactive dashboard using Streamlit to visualize cashflow, spending patterns, and category-wise insights.
+– Applied Git-based workflows for version control and project organization in a multi-module development setup.
+Neural Machine Translation | Python, TensorFlow, LSTM, NLP 2025
+– Built a sequence-to-sequence encoder–decoder LSTM model to translate English to Hindi using a parallel corpus of
+124,827 sentence pairs.
+– Implemented 300-dimensional embeddings and a 300-unit LSTM architecture with 18.4M trainable parameters,
+training on an 80/20 split dataset.
+– Designed separate training and inference models for real-time translation and accessed model convergence using training
+loss trends.
+Education
+Master of Science (M.Sc.) in Data Science Technische Universit¨at Dortmund, Germany
+Bachelor of Technology in Data Science Mukesh Patel School of Technology Management and Engineering, Mumbai, India
+Languages
+2025 – Present
+Graduated: 2023
+English Fluent
+German A1 (Basic Proficiency)
